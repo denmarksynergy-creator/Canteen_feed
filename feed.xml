@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Python feedgen</generator>
     <language>da</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:50:29 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:03:10 +0000</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title>Allergens (full list)</title>
@@ -30,7 +30,7 @@
 14. Molluscs
 15. Garlic</description>
       <guid isPermaLink="false">urn:canteen:c6bd89c463779d1d-20261204</guid>
-      <pubDate>Fri, 04 Dec 2026 05:50:29 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 14:03:10 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 - Sprout Lunch Menu:</title>
@@ -38,7 +38,7 @@
       <description>🍽 HUB1 - Sprout Lunch Menu:
 A selection of fresh seasonal vegetables that you can combine with a protein of your choice to create your own meal salad.</description>
       <guid isPermaLink="false">urn:canteen:82d66da546d880fc-20261204</guid>
-      <pubDate>Fri, 04 Dec 2026 05:50:29 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 14:03:10 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 - Homebound Lunch Menu:</title>
@@ -46,7 +46,7 @@ A selection of fresh seasonal vegetables that you can combine with a protein of 
       <description>🍽 HUB1 - Homebound Lunch Menu:
 Lightly cured chicken cooked tender with soup herbs, served with boiled potatoes and a horseradish sauce and topped with parsley. With pickled beetroot and lightly sautéed pointed cabbage with lemon and butter oil. Gluten free. (6+11)</description>
       <guid isPermaLink="false">urn:canteen:04898d2a6d13b38a-20261204</guid>
-      <pubDate>Fri, 04 Dec 2026 05:50:29 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 14:03:10 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 - Globetrotter Lunch Menu:</title>
@@ -56,7 +56,7 @@ Pollo alla cacciatora – hunter's-style Italian braised chicken with mushrooms,
 GREEN DISH: Dish
 Funghi alla cacciatora – hunter's-style Italian braised mushrooms with vegetables and olives in tomato, served with rosemary-roasted potatoes and topped with parsley. With chilli sauce and roasted courgette with lemon. Gluten free and vegan. (13+15)</description>
       <guid isPermaLink="false">urn:canteen:fcadb1db18728f75-20261204</guid>
-      <pubDate>Fri, 04 Dec 2026 05:50:29 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 14:03:10 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB3 - Lunch Menu:</title>
@@ -67,7 +67,7 @@ GREEN DISH: Dish
 Beans with Mexican flavours, smoked chilli, escabeche of cabbage and onion and a soft tortilla. A little spicy! (1+15)
 Kays</description>
       <guid isPermaLink="false">urn:canteen:9a3a96233fedd4fe-20261204</guid>
-      <pubDate>Fri, 04 Dec 2026 05:50:29 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 14:03:10 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB2 - Lunch Menu:</title>
@@ -77,7 +77,7 @@ GREEN DISH: Dish
 GREEN DISH: burger with burger dressing, pickles, iceberg lettuce and ketchup on the side. (1+6+13+15)
 Kays</description>
       <guid isPermaLink="false">urn:canteen:7311d40bfdf83733-20261204</guid>
-      <pubDate>Fri, 04 Dec 2026 05:50:29 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 14:03:10 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 – Kays - Lunch Menu:</title>
@@ -88,7 +88,7 @@ GREEN DISH: Dish
 Open halloumi gyros wrap – flatbread filled with Greek-spiced halloumi, vegetables and fries. With fresh vegetables and herbs (parsley and dill), smoked paprika-garlic dressing, chilli sauce and tzatziki. (1+2+6+11+13+15)
 Kays</description>
       <guid isPermaLink="false">urn:canteen:9684c705b8220dd0-20261204</guid>
-      <pubDate>Fri, 04 Dec 2026 05:50:29 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 14:03:10 +0000</pubDate>
     </item>
   </channel>
 </rss>
