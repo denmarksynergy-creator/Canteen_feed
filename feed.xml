@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>Canteen Menu - Thursday, 03 December 2026</title>
+    <title>Canteen Menu - Friday, 04 December 2026</title>
     <link>https://denmarksynergy-creator.github.io/Canteen_feed/feed.xml</link>
     <description>Daily updated canteen-menu</description>
     <atom:link href="https://denmarksynergy-creator.github.io/Canteen_feed/feed.xml" rel="self" type="application/rss+xml"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Python feedgen</generator>
     <language>da</language>
-    <lastBuildDate>Thu, 03 Dec 2026 04:39:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:50:29 +0000</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title>Allergens (full list)</title>
@@ -29,24 +29,24 @@
 13. Sulphur dioxide
 14. Molluscs
 15. Garlic</description>
-      <guid isPermaLink="false">urn:canteen:c6bd89c463779d1d-20261203</guid>
-      <pubDate>Thu, 03 Dec 2026 04:39:07 +0000</pubDate>
+      <guid isPermaLink="false">urn:canteen:c6bd89c463779d1d-20261204</guid>
+      <pubDate>Fri, 04 Dec 2026 05:50:29 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 - Sprout Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 - Sprout Lunch Menu:
 A selection of fresh seasonal vegetables that you can combine with a protein of your choice to create your own meal salad.</description>
-      <guid isPermaLink="false">urn:canteen:82d66da546d880fc-20261203</guid>
-      <pubDate>Thu, 03 Dec 2026 04:39:07 +0000</pubDate>
+      <guid isPermaLink="false">urn:canteen:82d66da546d880fc-20261204</guid>
+      <pubDate>Fri, 04 Dec 2026 05:50:29 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 - Homebound Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 - Homebound Lunch Menu:
 Lightly cured chicken cooked tender with soup herbs, served with boiled potatoes and a horseradish sauce and topped with parsley. With pickled beetroot and lightly sautéed pointed cabbage with lemon and butter oil. Gluten free. (6+11)</description>
-      <guid isPermaLink="false">urn:canteen:04898d2a6d13b38a-20261203</guid>
-      <pubDate>Thu, 03 Dec 2026 04:39:07 +0000</pubDate>
+      <guid isPermaLink="false">urn:canteen:04898d2a6d13b38a-20261204</guid>
+      <pubDate>Fri, 04 Dec 2026 05:50:29 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 - Globetrotter Lunch Menu:</title>
@@ -55,41 +55,40 @@ Lightly cured chicken cooked tender with soup herbs, served with boiled potatoes
 Pollo alla cacciatora – hunter's-style Italian braised chicken with mushrooms, vegetables and olives in tomato, served with rosemary-roasted potatoes and topped with parsley. With chilli sauce and roasted courgette with lemon. Gluten free. (13+15)
 GREEN DISH: Dish
 Funghi alla cacciatora – hunter's-style Italian braised mushrooms with vegetables and olives in tomato, served with rosemary-roasted potatoes and topped with parsley. With chilli sauce and roasted courgette with lemon. Gluten free and vegan. (13+15)</description>
-      <guid isPermaLink="false">urn:canteen:fcadb1db18728f75-20261203</guid>
-      <pubDate>Thu, 03 Dec 2026 04:39:07 +0000</pubDate>
+      <guid isPermaLink="false">urn:canteen:fcadb1db18728f75-20261204</guid>
+      <pubDate>Fri, 04 Dec 2026 05:50:29 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB3 - Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB3 - Lunch Menu:
-Baked saithe with potatoes, kale, browned butter, capers and coarse mustard. (3+6+11+15)
+Carnitas with pulled pork, smoked chilli, escabeche of cabbage and onion and a soft tortilla. A little spicy! (1+15)
 GREEN DISH: Dish
-Fried portobello mushrooms with potatoes, kale, browned butter, capers and coarse mustard. (6+11+15)
-— 7:30 a.m. to 5 p.m.</description>
-      <guid isPermaLink="false">urn:canteen:c35477c4f9eeb78d-20261203</guid>
-      <pubDate>Thu, 03 Dec 2026 04:39:07 +0000</pubDate>
+Beans with Mexican flavours, smoked chilli, escabeche of cabbage and onion and a soft tortilla. A little spicy! (1+15)
+Kays</description>
+      <guid isPermaLink="false">urn:canteen:9a3a96233fedd4fe-20261204</guid>
+      <pubDate>Fri, 04 Dec 2026 05:50:29 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB2 - Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB2 - Lunch Menu:
-Pork tenderloin in a tomato cream sauce with sautéed palm kale and pearl onion, served with potatoes. (6+13+15)
 GREEN DISH: Dish
-Sautéed pointed cabbage and beans in a tomato cream sauce with sautéed palm kale and pearl onion, served with potatoes. (6+13+15)
-— 7:30 a.m. to 5 p.m.</description>
-      <guid isPermaLink="false">urn:canteen:980e89fff0f09f41-20261203</guid>
-      <pubDate>Thu, 03 Dec 2026 04:39:07 +0000</pubDate>
+GREEN DISH: burger with burger dressing, pickles, iceberg lettuce and ketchup on the side. (1+6+13+15)
+Kays</description>
+      <guid isPermaLink="false">urn:canteen:7311d40bfdf83733-20261204</guid>
+      <pubDate>Fri, 04 Dec 2026 05:50:29 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 – Kays - Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 – Kays - Lunch Menu:
-Beef stew with Christmas spices, mushrooms and red wine, served with mashed potato and topped with gremolata. With fruit compote and pickled beetroot. (2+6+13+15)
+Open pork-neck gyros wrap – flatbread filled with Greek-spiced pork neck, vegetables and fries. With fresh vegetables and herbs (parsley and dill), smoked paprika-garlic dressing, chilli sauce and tzatziki. (1+2+6+11+13+15)
 GREEN DISH: Dish
-Soy-protein stew with Christmas spices, mushrooms and red wine, served with mashed potato and topped with gremolata. With fruit compote and pickled beetroot. (6+7+13+15)
-— 7:30 a.m. to 5 p.m.</description>
-      <guid isPermaLink="false">urn:canteen:b594fe6802d44010-20261203</guid>
-      <pubDate>Thu, 03 Dec 2026 04:39:07 +0000</pubDate>
+Open halloumi gyros wrap – flatbread filled with Greek-spiced halloumi, vegetables and fries. With fresh vegetables and herbs (parsley and dill), smoked paprika-garlic dressing, chilli sauce and tzatziki. (1+2+6+11+13+15)
+Kays</description>
+      <guid isPermaLink="false">urn:canteen:9684c705b8220dd0-20261204</guid>
+      <pubDate>Fri, 04 Dec 2026 05:50:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
