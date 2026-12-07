@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>Canteen Menu - Sunday, 06 December 2026</title>
+    <title>Canteen Menu - Monday, 07 December 2026</title>
     <link>https://denmarksynergy-creator.github.io/Canteen_feed/feed.xml</link>
     <description>Daily updated canteen-menu</description>
     <atom:link href="https://denmarksynergy-creator.github.io/Canteen_feed/feed.xml" rel="self" type="application/rss+xml"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Python feedgen</generator>
     <language>da</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:16:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:25:43 +0000</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title>Allergens (full list)</title>
@@ -29,8 +29,70 @@
 13. Sulphur dioxide
 14. Molluscs
 15. Garlic</description>
-      <guid isPermaLink="false">urn:canteen:c6bd89c463779d1d-20261206</guid>
-      <pubDate>Sun, 06 Dec 2026 15:16:49 +0000</pubDate>
+      <guid isPermaLink="false">urn:canteen:c6bd89c463779d1d-20261207</guid>
+      <pubDate>Mon, 07 Dec 2026 20:25:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>🍽 HUB1 - Sprout Lunch Menu:</title>
+      <link>https://hubnordic.madkastel.dk/en/menu</link>
+      <description>🍽 HUB1 - Sprout Lunch Menu:
+A selection of fresh seasonal vegetables that you can combine with a protein of your choice to create your own meal salad.</description>
+      <guid isPermaLink="false">urn:canteen:82d66da546d880fc-20261207</guid>
+      <pubDate>Mon, 07 Dec 2026 20:25:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>🍽 HUB1 - Homebound Lunch Menu:</title>
+      <link>https://hubnordic.madkastel.dk/en/menu</link>
+      <description>🍽 HUB1 - Homebound Lunch Menu:
+Curry-roasted chicken with curry sauce and rice, topped with parsley. With assorted condiments on the side. Gluten free. (6+15)</description>
+      <guid isPermaLink="false">urn:canteen:93fb433d79a51d69-20261207</guid>
+      <pubDate>Mon, 07 Dec 2026 20:25:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>🍽 HUB1 - Globetrotter Lunch Menu:</title>
+      <link>https://hubnordic.madkastel.dk/en/menu</link>
+      <description>🍽 HUB1 - Globetrotter Lunch Menu:
+Crispy fried chicken with baked potato topped with parsley. With two kinds of whipped butter and a fresh, crisp coleslaw with vinegar vinaigrette. Also available gluten free. (1+2+6+13+15)
+GREEN DISH: Dish
+Crispy fried cauliflower with baked potato topped with parsley. With two kinds of whipped butter and a fresh, crisp coleslaw with vinegar vinaigrette. Also available gluten free. (1+2+6+13+15)</description>
+      <guid isPermaLink="false">urn:canteen:314458fdb266746e-20261207</guid>
+      <pubDate>Mon, 07 Dec 2026 20:25:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>🍽 HUB3 - Lunch Menu:</title>
+      <link>https://hubnordic.madkastel.dk/en/menu</link>
+      <description>🍽 HUB3 - Lunch Menu:
+Roast chicken in Arabic spices with plenty of warmth, served with bulgur tabbouleh, a fresh mint salad and soured yoghurt. (1+6+8+13+15)
+GREEN DISH: Dish
+Falafel served with bulgur tabbouleh, a fresh mint salad and soured yoghurt. (1+6+8+13+15)
+Kays
+— 7:30 a.m. to 5 p.m.</description>
+      <guid isPermaLink="false">urn:canteen:c7213835783cd36d-20261207</guid>
+      <pubDate>Mon, 07 Dec 2026 20:25:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>🍽 HUB2 - Lunch Menu:</title>
+      <link>https://hubnordic.madkastel.dk/en/menu</link>
+      <description>🍽 HUB2 - Lunch Menu:
+Gochujang chicken with fried aubergine and rice. A Korean start to the week. (1+7+8+13)
+GREEN DISH: Dish
+Gochujang tofu with fried aubergine and rice. A Korean start to the week. (1+7+8+13)
+Kays
+— 7:30 a.m. to 5 p.m.</description>
+      <guid isPermaLink="false">urn:canteen:4d45062da11d99c2-20261207</guid>
+      <pubDate>Mon, 07 Dec 2026 20:25:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>🍽 HUB1 – Kays - Lunch Menu:</title>
+      <link>https://hubnordic.madkastel.dk/en/menu</link>
+      <description>🍽 HUB1 – Kays - Lunch Menu:
+Indonesian peanut-coconut stew with pork neck and vegetables, served with aromatic coconut rice and topped with spring onion. With roasted onions and salted peanuts, lime, coriander and an Asian cucumber salad with crisp chilli and garlic. Also available gluten free. (1+4+6+7+8+11+13+15)
+GREEN DISH: Dish
+Indonesian peanut-coconut stew with tofu and vegetables, served with aromatic coconut rice and topped with spring onion. With roasted onions and salted peanuts, lime, coriander and an Asian cucumber salad with crisp chilli and garlic. Also available gluten free and vegan. (1+4+7+8+11+13+15)
+Kays
+— 7:30 a.m. to 5 p.m.</description>
+      <guid isPermaLink="false">urn:canteen:c1cc939a093926c3-20261207</guid>
+      <pubDate>Mon, 07 Dec 2026 20:25:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
