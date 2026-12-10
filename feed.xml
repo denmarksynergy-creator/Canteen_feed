@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>Canteen Menu - Wednesday, 09 December 2026</title>
+    <title>Canteen Menu - Thursday, 10 December 2026</title>
     <link>https://denmarksynergy-creator.github.io/Canteen_feed/feed.xml</link>
     <description>Daily updated canteen-menu</description>
     <atom:link href="https://denmarksynergy-creator.github.io/Canteen_feed/feed.xml" rel="self" type="application/rss+xml"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Python feedgen</generator>
     <language>da</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:44:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:42:32 +0000</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title>Allergens (full list)</title>
@@ -29,56 +29,67 @@
 13. Sulphur dioxide
 14. Molluscs
 15. Garlic</description>
-      <guid isPermaLink="false">urn:canteen:c6bd89c463779d1d-20261209</guid>
-      <pubDate>Wed, 09 Dec 2026 18:44:52 +0000</pubDate>
+      <guid isPermaLink="false">urn:canteen:c6bd89c463779d1d-20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 20:42:32 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 - Sprout Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 - Sprout Lunch Menu:
 A selection of fresh seasonal vegetables that you can combine with a protein of your choice to create your own meal salad.</description>
-      <guid isPermaLink="false">urn:canteen:82d66da546d880fc-20261209</guid>
-      <pubDate>Wed, 09 Dec 2026 18:44:52 +0000</pubDate>
+      <guid isPermaLink="false">urn:canteen:82d66da546d880fc-20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 20:42:32 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 - Homebound Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 - Homebound Lunch Menu:
-Potato and vegetable rösti with a creamy mushroom sauce, topped with chives. With whipped crème fraîche mixed with ricotta, a cucumber salad, and lamb's lettuce tossed with croutons and a herb vinaigrette on the side. Gluten free without croutons. (1+6+11)</description>
-      <guid isPermaLink="false">urn:canteen:cda372afbc8bd7c8-20261209</guid>
-      <pubDate>Wed, 09 Dec 2026 18:44:52 +0000</pubDate>
+Bœuf bourguignon served with mashed potato topped with chopped parsley. With glazed carrots and a fresh green salad with haricots verts and mustard vinaigrette. Gluten free. (6+11+13+15)</description>
+      <guid isPermaLink="false">urn:canteen:6b8f494394200111-20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 20:42:32 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 - Globetrotter Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 - Globetrotter Lunch Menu:
-Vegetable chop suey with jasmine rice and boiled egg, topped with spring onion. With Asian cucumber salad, radishes and pickled ginger. Gluten free. (2+7+8+13+15)</description>
-      <guid isPermaLink="false">urn:canteen:b40cdff4e4f44496-20261209</guid>
-      <pubDate>Wed, 09 Dec 2026 18:44:52 +0000</pubDate>
+Bánh mì thịt nướng – Vietnamese bánh mì with roasted lemongrass-marinated pork neck, liver pâté, mayonnaise, quick-pickled vegetables and fresh vegetables, served with chilli-garlic roasted potatoes. With a sweet-and-sour mango salad. Not gluten free. (1+2+7+11+15)
+GREEN DISH: Dish
+Bánh mì đậu hũ sả ớt – Vietnamese bánh mì with roasted lemongrass and chilli tofu, hummus, mayonnaise, quick-pickled vegetables and fresh vegetables, served with chilli-garlic roasted potatoes. With a sweet-and-sour mango salad. Not gluten free. (1+2+7+8+11+15)</description>
+      <guid isPermaLink="false">urn:canteen:916a6c093a64cef7-20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 20:42:32 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB3 - Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB3 - Lunch Menu:
-Egg cake (æggekage) with potatoes and cream, served with Mediterranean-style ratatouille and parsley pesto. (2+6+13+15)</description>
-      <guid isPermaLink="false">urn:canteen:d5dbe4e9370364a0-20261209</guid>
-      <pubDate>Wed, 09 Dec 2026 18:44:52 +0000</pubDate>
+Bánh mì with pulled duck in a baguette with lightly pickled vegetables and classic mayonnaise. (1+2+8+11+13+15)
+GREEN DISH: Dish
+GREEN DISH: marinated as a vegetarian bánh mì with lightly pickled vegetables and classic mayonnaise. (1+2+7+8+11+13+15)
+— 7:30 a.m. to 5 p.m.</description>
+      <guid isPermaLink="false">urn:canteen:632b74bfd1f6a242-20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 20:42:32 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB2 - Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB2 - Lunch Menu:
-Lentil dal in coconut milk – fresh and tangy, with a relish of fennel, pumpkin and aromatic spices. Served with naan bread and rice. (1+13+15)</description>
-      <guid isPermaLink="false">urn:canteen:5a25f555d3d4d751-20261209</guid>
-      <pubDate>Wed, 09 Dec 2026 18:44:52 +0000</pubDate>
+Danish meatballs (frikadeller) with creamed cabbage and boiled potatoes, served with a small herb salad. (1+6+11+13+15)
+GREEN DISH: Dish
+Vegetable patties with creamed cabbage and boiled potatoes, served with a small herb salad. (1+6+11+13+15)
+— 7:30 a.m. to 5 p.m.</description>
+      <guid isPermaLink="false">urn:canteen:d49decb1f98ebdcf-20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 20:42:32 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 – Kays - Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 – Kays - Lunch Menu:
-Homemade falafel with hummus and mujadara (Levantine rice and lentil salad with caramelised onion), served with pita bread. With harissa, tzatziki, lemon, garlic mayonnaise, red cabbage and red onion tossed with sumac and a fresh Mediterranean salad. Also available gluten free. (1+2+6+8+11+13+15)</description>
-      <guid isPermaLink="false">urn:canteen:f58e09947f813282-20261209</guid>
-      <pubDate>Wed, 09 Dec 2026 18:44:52 +0000</pubDate>
+Cajun/creole fish'n'chips: blackened fish cakes (saithe) with sweet-potato fries and steamed corn on the cob tossed in a garlic butter oil with parsley. With remoulade, cajun tartar sauce, lime cream and a fresh green salad with apple-cider vinaigrette. Also available gluten free. (1+2+3+6+11+15)
+GREEN DISH: Dish
+Cajun/creole fish'n'chips: blackened chickpea and vegetable cakes with sweet-potato fries and steamed corn on the cob tossed in a garlic butter oil with parsley. With remoulade, cajun tartar sauce, lime cream and a fresh green salad with apple-cider vinaigrette. Also available gluten free. (1+2+6+11+15)
+— 7:30 a.m. to 5 p.m.</description>
+      <guid isPermaLink="false">urn:canteen:e445dd38c0abd07e-20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 20:42:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
