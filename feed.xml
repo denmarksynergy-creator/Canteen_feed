@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>Canteen Menu - Wednesday, 16 December 2026</title>
+    <title>Canteen Menu - Thursday, 17 December 2026</title>
     <link>https://denmarksynergy-creator.github.io/Canteen_feed/feed.xml</link>
     <description>Daily updated canteen-menu</description>
     <atom:link href="https://denmarksynergy-creator.github.io/Canteen_feed/feed.xml" rel="self" type="application/rss+xml"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Python feedgen</generator>
     <language>da</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:50:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:33:21 +0000</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title>Allergens (full list)</title>
@@ -29,56 +29,67 @@
 13. Sulphur dioxide
 14. Molluscs
 15. Garlic</description>
-      <guid isPermaLink="false">urn:canteen:c6bd89c463779d1d-20261216</guid>
-      <pubDate>Wed, 16 Dec 2026 15:50:52 +0000</pubDate>
+      <guid isPermaLink="false">urn:canteen:c6bd89c463779d1d-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 11:33:21 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 - Sprout Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 - Sprout Lunch Menu:
 A selection of fresh seasonal vegetables that you can combine with a protein of your choice to create your own meal salad.</description>
-      <guid isPermaLink="false">urn:canteen:82d66da546d880fc-20261216</guid>
-      <pubDate>Wed, 16 Dec 2026 15:50:52 +0000</pubDate>
+      <guid isPermaLink="false">urn:canteen:82d66da546d880fc-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 11:33:21 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 - Homebound Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 - Homebound Lunch Menu:
-GREEN DISH: 'burning love' made with mushrooms, onion and leek, served with mashed potato and topped with chives. With pickled beetroot and thyme-roasted carrots. Gluten free. (6)</description>
-      <guid isPermaLink="false">urn:canteen:8fe305fb2dada248-20261216</guid>
-      <pubDate>Wed, 16 Dec 2026 15:50:52 +0000</pubDate>
+Roast pork (flæskesteg) with Christmas gravy, warm red cabbage, boiled potatoes and topped with parsley. With potato crisps, lingonberry sauce and cucumber salad. Gluten free. (6)</description>
+      <guid isPermaLink="false">urn:canteen:ae6cd4d5ceba3c69-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 11:33:21 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 - Globetrotter Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 - Globetrotter Lunch Menu:
-Chupe de quinoa – creamy Peruvian soup with quinoa, vegetables, fava beans and salad cheese, topped with fresh herbs and a lime-avocado crème fraîche. With sourdough toast and a fresh tomato salad with red onion, cucumber and lime vinaigrette. Also available gluten free. (1+6+15)</description>
-      <guid isPermaLink="false">urn:canteen:ec7ba8636c3af9c0-20261216</guid>
-      <pubDate>Wed, 16 Dec 2026 15:50:52 +0000</pubDate>
+Beef jjangbap – a spiced and lightly sweet Korean dish with beef and vegetables served on rice and topped with a sunny-side egg and spring onion. With yellow pickled radish, raw red onion and a crushed cucumber salad. Also available gluten free. (1+2+7+8+13+15)
+GREEN DISH: Dish
+Pea-protein jjangbap – a spiced and lightly sweet Korean dish with pea protein and vegetables served on rice and topped with a sunny-side egg and spring onion. With yellow pickled radish, raw red onion and a crushed cucumber salad. Also available gluten free and vegan. (1+2+7+8+13+15)</description>
+      <guid isPermaLink="false">urn:canteen:d6a13eabc5eeb96a-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 11:33:21 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB3 - Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB3 - Lunch Menu:
-Red-lentil dal served with rice, raita and mango chutney – a house classic. (6+15)</description>
-      <guid isPermaLink="false">urn:canteen:8c5d28c6f5ae97c8-20261216</guid>
-      <pubDate>Wed, 16 Dec 2026 15:50:52 +0000</pubDate>
+Roast turkey with oregano and smoked paprika, served with tzatziki and potatoes – what's not to like. (6+13+15)
+GREEN DISH: Dish
+Roasted veggie patty with oregano and smoked paprika, served with tzatziki and potatoes. (6+13+15)
+— 7:30 a.m. to 5 p.m.</description>
+      <guid isPermaLink="false">urn:canteen:4c4f47c6700d7d34-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 11:33:21 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB2 - Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB2 - Lunch Menu:
-Creamy pasta with mushrooms, sautéed cavolo nero and olives. (1+6+15)</description>
-      <guid isPermaLink="false">urn:canteen:ff984484835e9f52-20261216</guid>
-      <pubDate>Wed, 16 Dec 2026 15:50:52 +0000</pubDate>
+Larb moo – Thai-style pork, deep flavour and lovely freshness. (3+7+8+13+15)
+GREEN DISH: Dish
+Larb with tofu – deep flavour and lovely freshness. (3+7+8+13+15)
+— 7:30 a.m. to 5 p.m.</description>
+      <guid isPermaLink="false">urn:canteen:3516d7f25c8f23e7-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 11:33:21 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 – Kays - Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 – Kays - Lunch Menu:
-Vegetable chow mein – plenty of flash-fried vegetables and noodles tossed in an umami-rich, homemade vegan chow mein sauce, topped with a sunny-side egg and a mix of spring onion and sesame seeds. With lime, coriander, chilli sauce and steamed edamame topped with flake salt. Also available gluten free and vegan. (1+2+7+8+13)</description>
-      <guid isPermaLink="false">urn:canteen:8d6b94aa249748a4-20261216</guid>
-      <pubDate>Wed, 16 Dec 2026 15:50:52 +0000</pubDate>
+Chicken nuggets tossed with shichimi togarashi, served with rice and Japanese curry sauce and topped with finely shredded cabbage salad with spring onion. With pickled ginger, chilli sauce and a smashed cucumber salad with wakame. Also available gluten free. (1+2+7+8+13+15)
+GREEN DISH: Dish
+Vegan nuggets tossed with shichimi togarashi, served with rice and Japanese curry sauce and topped with finely shredded cabbage salad with spring onion. With pickled ginger, chilli sauce and a smashed cucumber salad with wakame. Also available gluten free and vegan. (1+7+8+13+15)
+— 7:30 a.m. to 5 p.m.</description>
+      <guid isPermaLink="false">urn:canteen:a9534c4f7bfc6c89-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 11:33:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
