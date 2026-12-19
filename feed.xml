@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>Canteen Menu - Friday, 18 December 2026</title>
+    <title>Canteen Menu - Saturday, 19 December 2026</title>
     <link>https://denmarksynergy-creator.github.io/Canteen_feed/feed.xml</link>
     <description>Daily updated canteen-menu</description>
     <atom:link href="https://denmarksynergy-creator.github.io/Canteen_feed/feed.xml" rel="self" type="application/rss+xml"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Python feedgen</generator>
     <language>da</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:03:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:29:33 +0000</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title>Allergens (full list)</title>
@@ -29,67 +29,8 @@
 13. Sulphur dioxide
 14. Molluscs
 15. Garlic</description>
-      <guid isPermaLink="false">urn:canteen:c6bd89c463779d1d-20261218</guid>
-      <pubDate>Fri, 18 Dec 2026 11:03:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>🍽 HUB1 - Sprout Lunch Menu:</title>
-      <link>https://hubnordic.madkastel.dk/en/menu</link>
-      <description>🍽 HUB1 - Sprout Lunch Menu:
-A selection of fresh seasonal vegetables that you can combine with a protein of your choice to create your own meal salad.</description>
-      <guid isPermaLink="false">urn:canteen:82d66da546d880fc-20261218</guid>
-      <pubDate>Fri, 18 Dec 2026 11:03:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>🍽 HUB1 - Homebound Lunch Menu:</title>
-      <link>https://hubnordic.madkastel.dk/en/menu</link>
-      <description>🍽 HUB1 - Homebound Lunch Menu:
-Roast pork (flæskesteg) with Christmas gravy, warm red cabbage, boiled potatoes and topped with parsley. With potato crisps, lingonberry sauce and cucumber salad. Gluten free. (6)</description>
-      <guid isPermaLink="false">urn:canteen:ae6cd4d5ceba3c69-20261218</guid>
-      <pubDate>Fri, 18 Dec 2026 11:03:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>🍽 HUB1 - Globetrotter Lunch Menu:</title>
-      <link>https://hubnordic.madkastel.dk/en/menu</link>
-      <description>🍽 HUB1 - Globetrotter Lunch Menu:
-Beef jjangbap – a spiced and lightly sweet Korean dish with beef and vegetables served on rice and topped with a sunny-side egg and spring onion. With yellow pickled radish, raw red onion and a crushed cucumber salad. Also available gluten free. (1+2+7+8+13+15)
-GREEN DISH: Dish
-Pea-protein jjangbap – a spiced and lightly sweet Korean dish with pea protein and vegetables served on rice and topped with a sunny-side egg and spring onion. With yellow pickled radish, raw red onion and a crushed cucumber salad. Also available gluten free and vegan. (1+2+7+8+13+15)</description>
-      <guid isPermaLink="false">urn:canteen:d6a13eabc5eeb96a-20261218</guid>
-      <pubDate>Fri, 18 Dec 2026 11:03:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>🍽 HUB3 - Lunch Menu:</title>
-      <link>https://hubnordic.madkastel.dk/en/menu</link>
-      <description>🍽 HUB3 - Lunch Menu:
-Pan-fried fish fillet with boiled potatoes, parsley sauce and a fresh lemon. (1+2+3+6+11+15)
-GREEN DISH: Dish
-Sweet pepper schnitzel with boiled potatoes, parsley sauce and a fresh lemon. (1+2+6+11+15)
-Kays</description>
-      <guid isPermaLink="false">urn:canteen:833b6d3f862649f5-20261218</guid>
-      <pubDate>Fri, 18 Dec 2026 11:03:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>🍽 HUB2 - Lunch Menu:</title>
-      <link>https://hubnordic.madkastel.dk/en/menu</link>
-      <description>🍽 HUB2 - Lunch Menu:
-Choripan – Argentine-inspired hot dog with chimichurri and chorizo sausage, served with a fresh white-bean salad. (1+6+13+15)
-GREEN DISH: Dish
-GREEN DISH: – Argentine-inspired hot dog with chimichurri and smoked vegetarian sausage, served with a fresh white-bean salad. (1+6+13+15)
-Kays</description>
-      <guid isPermaLink="false">urn:canteen:c981c1b29dbc85bc-20261218</guid>
-      <pubDate>Fri, 18 Dec 2026 11:03:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>🍽 HUB1 – Kays - Lunch Menu:</title>
-      <link>https://hubnordic.madkastel.dk/en/menu</link>
-      <description>🍽 HUB1 – Kays - Lunch Menu:
-Beef cheeseburger with all the trimmings in a crisp sesame bun, served with fries. With a selection of dips and kosher pickles. Also available gluten free. (1+2+6+11+13+15)
-GREEN DISH: Dish
-Cheeseburger with a soy-protein patty and all the trimmings in a crisp sesame bun, served with fries. With a selection of dips and kosher pickles. Also available gluten free and vegan. (1+2+6+7+11+13+15)
-Kays</description>
-      <guid isPermaLink="false">urn:canteen:48c523cd52c9b975-20261218</guid>
-      <pubDate>Fri, 18 Dec 2026 11:03:50 +0000</pubDate>
+      <guid isPermaLink="false">urn:canteen:c6bd89c463779d1d-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 11:29:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
