@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>Canteen Menu - Wednesday, 23 December 2026</title>
+    <title>Canteen Menu - Thursday, 24 December 2026</title>
     <link>https://denmarksynergy-creator.github.io/Canteen_feed/feed.xml</link>
     <description>Daily updated canteen-menu</description>
     <atom:link href="https://denmarksynergy-creator.github.io/Canteen_feed/feed.xml" rel="self" type="application/rss+xml"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Python feedgen</generator>
     <language>da</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:02:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:14:43 +0000</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title>Allergens (full list)</title>
@@ -29,56 +29,52 @@
 13. Sulphur dioxide
 14. Molluscs
 15. Garlic</description>
-      <guid isPermaLink="false">urn:canteen:c6bd89c463779d1d-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:02:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>🍽 HUB1 - Sprout Lunch Menu:</title>
-      <link>https://hubnordic.madkastel.dk/en/menu</link>
-      <description>🍽 HUB1 - Sprout Lunch Menu:
-A selection of fresh seasonal vegetables that you can combine with a protein of your choice to create your own meal salad.</description>
-      <guid isPermaLink="false">urn:canteen:82d66da546d880fc-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:02:52 +0000</pubDate>
+      <guid isPermaLink="false">urn:canteen:c6bd89c463779d1d-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 12:14:43 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 - Homebound Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 - Homebound Lunch Menu:
-Vol-au-vents with mushrooms à la crème and asparagus, topped with chopped parsley and toasted pumpkin seeds. With a lovely green Christmas salad of kale, apple, grapes and walnuts tossed in apple-cider vinaigrette. Also available gluten free. (1+6+9+13)</description>
-      <guid isPermaLink="false">urn:canteen:8615c6d080ced172-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:02:52 +0000</pubDate>
+Closed
+— 7:30 a.m. to 5 p.m.</description>
+      <guid isPermaLink="false">urn:canteen:bb099c949826d1ec-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 12:14:43 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 - Globetrotter Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 - Globetrotter Lunch Menu:
-Avocado and tofu sushi, served with a tasty Japanese soybean and fava-bean salad. With pickled ginger, wasabi and wakame. (7)</description>
-      <guid isPermaLink="false">urn:canteen:a9ff4abc8e7134ee-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:02:52 +0000</pubDate>
+Closed</description>
+      <guid isPermaLink="false">urn:canteen:4ff58a9fc9361222-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 12:14:43 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB3 - Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB3 - Lunch Menu:
-Closed for Christmas</description>
-      <guid isPermaLink="false">urn:canteen:4cead5b8d54098b9-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:02:52 +0000</pubDate>
+— 7:30 a.m. to 5 p.m.
+Closed</description>
+      <guid isPermaLink="false">urn:canteen:fc3cf47eb8125791-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 12:14:43 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB2 - Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB2 - Lunch Menu:
-Creamy vegetable soup with plenty of tasty toppings and focaccia bread. (1+6+13+15)</description>
-      <guid isPermaLink="false">urn:canteen:a3db3fc07fb9685d-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:02:52 +0000</pubDate>
+Closed for New Year – Happy New Year
+— 7:30 a.m. to 5 p.m.</description>
+      <guid isPermaLink="false">urn:canteen:8b580e2946715398-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 12:14:43 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 – Kays - Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 – Kays - Lunch Menu:
-Rajma Masala – spiced and creamy Indian kidney-bean curry with onion and tomato, served with jeera rice and garlic toast and topped with parsley. With lime pickle, coriander, kachumber salad and chilli sauce. Also available gluten free and vegan. (1+6+7+8+13+15)</description>
-      <guid isPermaLink="false">urn:canteen:2fd731e074eb4cff-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:02:52 +0000</pubDate>
+Closed for New Year – Happy New Year
+— 7:30 a.m. to 5 p.m.</description>
+      <guid isPermaLink="false">urn:canteen:7f5a125f4f0c09df-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 12:14:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
