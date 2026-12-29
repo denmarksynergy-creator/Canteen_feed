@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>Canteen Menu - Monday, 28 December 2026</title>
+    <title>Canteen Menu - Tuesday, 29 December 2026</title>
     <link>https://denmarksynergy-creator.github.io/Canteen_feed/feed.xml</link>
     <description>Daily updated canteen-menu</description>
     <atom:link href="https://denmarksynergy-creator.github.io/Canteen_feed/feed.xml" rel="self" type="application/rss+xml"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Python feedgen</generator>
     <language>da</language>
-    <lastBuildDate>Mon, 28 Dec 2026 17:26:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:21:59 +0000</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title>Allergens (full list)</title>
@@ -29,60 +29,52 @@
 13. Sulphur dioxide
 14. Molluscs
 15. Garlic</description>
-      <guid isPermaLink="false">urn:canteen:c6bd89c463779d1d-20261228</guid>
-      <pubDate>Mon, 28 Dec 2026 17:26:45 +0000</pubDate>
+      <guid isPermaLink="false">urn:canteen:c6bd89c463779d1d-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 13:21:59 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 - Homebound Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 - Homebound Lunch Menu:
-Closed
-Kays
-— 7:30 a.m. to 5 p.m.</description>
-      <guid isPermaLink="false">urn:canteen:fabb5b5aede04354-20261228</guid>
-      <pubDate>Mon, 28 Dec 2026 17:26:45 +0000</pubDate>
+Closed</description>
+      <guid isPermaLink="false">urn:canteen:bf20a670065b10e0-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 13:21:59 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 - Globetrotter Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 - Globetrotter Lunch Menu:
 Closed</description>
-      <guid isPermaLink="false">urn:canteen:4ff58a9fc9361222-20261228</guid>
-      <pubDate>Mon, 28 Dec 2026 17:26:45 +0000</pubDate>
+      <guid isPermaLink="false">urn:canteen:4ff58a9fc9361222-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 13:21:59 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB3 - Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB3 - Lunch Menu:
-Kays
-— 7:30 a.m. to 5 p.m.
 Closed</description>
-      <guid isPermaLink="false">urn:canteen:87b37fb43eacf76f-20261228</guid>
-      <pubDate>Mon, 28 Dec 2026 17:26:45 +0000</pubDate>
+      <guid isPermaLink="false">urn:canteen:97fb4cbd7363a2c2-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 13:21:59 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB2 - Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB2 - Lunch Menu:
-Steamed saithe with roasted root vegetables and a sauce of blue mussels and lobster. (1+3+5+10+13+14)
+Pasta with meatballs in tomato sauce. (1+13+15)
 GREEN DISH: Dish
-Salt-baked celeriac with olives and black beans, served with root vegetables in a chive vinaigrette. (10)
-Kays
-— 7:30 a.m. to 5 p.m.</description>
-      <guid isPermaLink="false">urn:canteen:c09b43d94587f6f9-20261228</guid>
-      <pubDate>Mon, 28 Dec 2026 17:26:45 +0000</pubDate>
+GREEN DISH: meatballs in tomato sauce. (1+13+15)</description>
+      <guid isPermaLink="false">urn:canteen:c431a5b04ec707a9-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 13:21:59 +0000</pubDate>
     </item>
     <item>
       <title>🍽 HUB1 – Kays - Lunch Menu:</title>
       <link>https://hubnordic.madkastel.dk/en/menu</link>
       <description>🍽 HUB1 – Kays - Lunch Menu:
-Bœuf Bourguignon – tender French beef stew served on mashed potato and topped with parsley. With a fresh French salad with mustard vinaigrette. The dish is gluten free. (6+10+11+13+15)
+Sicilian white pizza with spiced chicken and plenty of cheese, topped with tasty bitter Italian salads. With a tomato salad with olives and basil. Unfortunately not available gluten free. (1+6+13+15)
 GREEN DISH: Dish
-Spiced pea-protein stew served on mashed potato and topped with parsley. With a fresh French salad with mustard vinaigrette. The dish is gluten free. (6+10+11+13+15)
-Kays
-— 7:30 a.m. to 5 p.m.</description>
-      <guid isPermaLink="false">urn:canteen:15f2d65739ee87be-20261228</guid>
-      <pubDate>Mon, 28 Dec 2026 17:26:45 +0000</pubDate>
+Pasta pesto with mushrooms, topped with parmesan and tasty bitter Italian salads. With a tomato salad with olives and basil. Also available gluten free. (1+6+13+15)</description>
+      <guid isPermaLink="false">urn:canteen:e9158c3f0ce2bab7-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 13:21:59 +0000</pubDate>
     </item>
   </channel>
 </rss>
